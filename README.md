@@ -4,7 +4,7 @@ A creative ASCII art animation that constructs the planet Saturn using character
 
 ## Preview
 
-![Saturn Preview](screenshots/saturn-preview.png)
+![Saturn Preview](screenshots/Saturn-preview.png)
 
 ## Features
 - Neon green terminal aesthetic
